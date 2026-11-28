@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+*.gguf
+*.bin
+*.wav
+*.pcm
+*.mp3
+*.ogg
+*.AppImage
+.env

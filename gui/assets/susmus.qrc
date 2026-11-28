@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="susmus.svg">susmus.svg</file>
+  </qresource>
+</RCC>

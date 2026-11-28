@@ -1,0 +1,9 @@
+[Unit]
+Description=Susmus: hide KDE audio OSDs while dictating
+PartOf=susmus.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=%h/.local/bin/susmus osd-quiet
+ExecStop=%h/.local/bin/susmus osd-restore
